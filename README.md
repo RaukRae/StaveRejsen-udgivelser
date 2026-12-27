@@ -18,7 +18,7 @@ Barnet hører ordet, bygger det med bogstavbrikker og rejser gennem syv verdener
 - **Hjælp uden at få svaret foræret.** Uffe giver først et tip og viser, hvor ordet kan deles. Et bogstav får man først, når man selv har prøvet.
 - **Et passende niveau.** En lille test i starten finder ud af, hvor barnet skal begynde.
 - **Syv verdener med stigende sværhed.** Fra korte ord som *is* og *ko* til lange, sammensatte ord.
-- **Lyst til at blive ved.** Point og stjerner kan bruges på hatte, briller og tøj til Uffe.
+- **Lyst til at blive ved.** Barnet samler stjerner på banerne og bruger sine point på hatte, briller og tøj til Uffe.
 
 <table>
 <tr>
@@ -31,7 +31,7 @@ Barnet hører ordet, bygger det med bogstavbrikker og rejser gennem syv verdener
 
 ## Hent spillet
 
-<a href="https://github.com/RaukRae/StaveRejsen-udgivelser/releases/download/v1.4.1/StaveRejsen-Setup-1.4.1.exe"><img src="billeder/download.svg" width="380" alt="Hent StaveRejsen til Windows"></a>
+<a href="https://github.com/RaukRae/StaveRejsen-udgivelser/releases/download/v1.4.1/StaveRejsen-Setup-1.4.1.exe"><img src="billeder/hent.svg" width="420" alt="Hent StaveRejsen til Windows"></a>
 
 Version 1.4.1 · Windows 10 eller 11 (64-bit) · cirka 110 MB
 
