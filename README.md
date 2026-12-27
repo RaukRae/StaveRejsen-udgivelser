@@ -72,6 +72,6 @@ Når der kommer en ny version, viser spillet en besked. Den bliver først hentet
 - Navne, point og resultater gemmes kun på jeres egen computer og bliver ikke sendt til nogen server.
 - De gemte data er krypteret på Windows.
 - Spillet virker uden internet. Når der er forbindelse, spørger det kun GitHub, om der er kommet en ny version.
-- **Slettes data eller computeren, er de tabt.** Gem derfor en kopi med **Eksportér brugerdata** i Forældre-hjørnet. Kopien er ikke krypteret, så pas på den.
+- **Bliver data slettet, eller går computeren i stykker, er de tabt.** Gem derfor en kopi med **Eksportér brugerdata** i Forældre-hjørnet. Kopien er ikke krypteret, så pas på den.
 
 <sub>Børnene på billederne er opdigtede testprofiler.</sub>
