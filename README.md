@@ -31,9 +31,9 @@ Barnet hører ordet, bygger det med bogstavbrikker og rejser gennem syv verdener
 
 ## Hent spillet
 
-<a href="https://github.com/RaukRae/StaveRejsen-udgivelser/releases/download/v1.4.1/StaveRejsen-Setup-1.4.1.exe"><img src="billeder/hent.svg" width="420" alt="Hent StaveRejsen til Windows"></a>
+<a href="https://github.com/RaukRae/StaveRejsen-udgivelser/releases/latest/download/StaveRejsen-Setup.exe"><img src="billeder/hent.svg" width="420" alt="Hent StaveRejsen til Windows"></a>
 
-Version 1.4.1 · Windows 10 eller 11 (64-bit) · cirka 110 MB
+Nyeste version · Windows 10 eller 11 (64-bit) · cirka 110 MB
 
 [Se alle versioner](https://github.com/RaukRae/StaveRejsen-udgivelser/releases)
 
